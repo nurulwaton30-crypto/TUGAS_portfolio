@@ -1,0 +1,413 @@
+/* ================================================
+   RESET - Menghapus styling default browser
+   ================================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ================================================
+   HEADER & NAVIGASI
+   ================================================ */
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background-color: #2c3e50;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #3498db;
+}
+
+.menu-toggle {
+    display: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* ================================================
+   MAIN CONTENT
+   ================================================ */
+main {
+    margin-top: 60px;
+}
+
+/* ================================================
+   BAGIAN HERO (Halaman Beranda)
+   ================================================ */
+.hero {
+    min-height: calc(100vh - 60px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: #3498db;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+}
+
+/* ================================================
+   BAGIAN BIASA (Section)
+   ================================================ */
+.section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-header h2 {
+    font-size: 36px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.section-header p {
+    font-size: 16px;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Warna latar belakang untuk beberapa section */
+.soft-bg {
+    background-color: #ecf0f1;
+}
+
+/* ================================================
+   GRID LAYOUT (untuk foto, kartu, dsb)
+   ================================================ */
+.about-grid,
+.skill-grid,
+.project-grid {
+    display: grid;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+/* Layout untuk tentang saya */
+.about-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+
+/* Layout untuk skill */
+.skill-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+/* Layout untuk proyek */
+.project-grid {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* ================================================
+   FOTO PROFIL
+   ================================================ */
+.about-image {
+    text-align: center;
+}
+
+.about-image img {
+    max-width: 250px;
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* ================================================
+   KARTU (Card)
+   ================================================ */
+.about-card,
+.skill-card,
+.project-card,
+.contact-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.about-card h3,
+.project-card h3 {
+    font-size: 22px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.about-card p,
+.project-card p {
+    color: #555;
+    line-height: 1.8;
+}
+
+.about-card ul {
+    list-style: none;
+}
+
+.about-card li {
+    padding: 8px 0;
+    color: #555;
+    border-bottom: 1px solid #eee;
+}
+
+.about-card li:last-child {
+    border-bottom: none;
+}
+
+/* Skill card styling */
+.skill-card {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: #2c3e50;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    background-color: #3498db;
+    color: white;
+}
+
+/* Project card styling */
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(52, 152, 219, 0.3);
+}
+
+/* Contact card styling */
+
+.contact-card {
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contact-card p {
+    color: #555;
+}
+
+.contact-card a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.contact-card a:hover {
+    color: #2980b9;
+    text-decoration: underline;
+}
+    margin-top: 20px;
+    padding: 15px 40px;
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+#contactBtn:hover {
+    background-color: #229954;
+}
+
+/* ================================================
+   FOOTER
+   ================================================ */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 80px;
+}
+
+/* ================================================
+   RESPONSIVE - untuk layar kecil (tablet)
+   ================================================ */
+@media (max-width: 768px) {
+    /* Tampilkan menu toggle dan sembunyikan nav links */
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    /* Ubah layout hero */
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    /* Grid layout untuk tentang */
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Grid layout untuk proyek */
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Ukuran foto lebih kecil */
+    .about-image img {
+        max-width: 200px;
+    }
+
+    /* Padding section dikurangi */
+    .section {
+        padding: 60px 20px;
+    }
+
+    .section-header h2 {
+        font-size: 28px;
+    }
+}
+
+/* ================================================
+   RESPONSIVE - untuk layar sangat kecil (mobile)
+   ================================================ */
+@media (max-width: 480px) {
+    /* Ukuran font hero lebih kecil */
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    /* Ukuran font section header */
+    .section-header h2 {
+        font-size: 24px;
+    }
+
+    /* Grid skill di mobile */
+    .skill-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Padding kartu dikurangi */
+    .about-card,
+    .skill-card,
+    .project-card,
+    .contact-card {
+        padding: 20px;
+    }
+
+    .btn {
+        padding: 12px 25px;
+        font-size: 14px;
+    }
+}
